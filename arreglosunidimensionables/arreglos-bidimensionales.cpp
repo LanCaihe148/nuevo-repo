@@ -1,0 +1,36 @@
+#include<iostream>
+
+using namespace std;
+
+int main(){
+
+    system("cls");
+
+    /** MATRICES
+     *     C0   C1   C2
+     *  F0  1    2    3
+     *  F1  4    5    6
+     *  F2  7    8    9 
+     * **/
+
+    int A[][3]={{1,2,3}, {4,5,6}, {7,8,9}};
+    int filas=3, columnas=3;
+    int B[filas] [columnas];
+
+    for(int i=0;i<columnas;i++){
+        for(int j=0;j<filas;j++){
+            cout<<" ["<<j<<"]["<<i<<"] :";
+            cin>>B[j][i];
+        }
+        cout<<endl;
+    }
+
+    for(int i=0;i<filas;i++){
+        for(int j=0;j<columnas;j++){
+            cout<<B[i][j]<<" ";
+        }
+        cout<<endl;
+    }
+
+    return 0;
+}
